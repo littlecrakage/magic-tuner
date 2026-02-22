@@ -1,0 +1,14 @@
+{
+  "id": "bugle",
+  "icon": "📯",
+  "labelKey": "bugleLabel",
+  "buttonKey": "bugle",
+  "notes": [
+    { "name": "C4",  "freq": 261.63, "label": "C",  "detailKey": "bugleC4" },
+    { "name": "G4",  "freq": 392.00, "label": "G",  "detailKey": "bugleG4" },
+    { "name": "C5",  "freq": 523.25, "label": "C",  "detailKey": "bugleC5" },
+    { "name": "E5",  "freq": 659.25, "label": "E",  "detailKey": "bugleE5" },
+    { "name": "G5",  "freq": 783.99, "label": "G",  "detailKey": "bugleG5" },
+    { "name": "C6",  "freq": 1046.50, "label": "C", "detailKey": "bugleC6" }
+  ]
+}

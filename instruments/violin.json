@@ -1,0 +1,12 @@
+{
+  "id": "violin",
+  "icon": "🎻",
+  "labelKey": "violinLabel",
+  "buttonKey": "violin",
+  "notes": [
+    { "name": "G3",  "freq": 196.00, "label": "G",  "detailKey": "violinG3" },
+    { "name": "D4",  "freq": 293.66, "label": "D",  "detailKey": "violinD4" },
+    { "name": "A4",  "freq": 440.00, "label": "A",  "detailKey": "violinA4" },
+    { "name": "E5",  "freq": 659.25, "label": "E",  "detailKey": "violinE5" }
+  ]
+}

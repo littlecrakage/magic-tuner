@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Tune your trumpet or guitar with this free, mobile-friendly chromatic tuner.">
+  <title>Tuner — Trumpet & Guitar</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Header -->
+    <header>
+      <div id="lang-toggle">
+        <button class="lang-btn active" data-lang="en">🇬🇧 EN</button>
+        <button class="lang-btn" data-lang="fr">🇫🇷 FR</button>
+      </div>
+      <h1>🎵 Tuner</h1>
+      <div id="instrument-toggle">
+        <!-- Instrument buttons are generated dynamically from instruments/*.json -->
+      </div>
+      <div id="notation-toggle">
+        <button class="notation-btn active" data-notation="standard">A B C</button>
+        <button class="notation-btn" data-notation="latin">Do Ré Mi</button>
+      </div>
+    </header>
+
+    <!-- Main tuner display -->
+    <main>
+      <!-- Gauge -->
+      <div id="tuner-display">
+        <div id="gauge-container">
+          <svg id="gauge" viewBox="0 0 300 180" preserveAspectRatio="xMidYMid meet">
+            <!-- Background arc -->
+            <path d="M 30 160 A 120 120 0 0 1 270 160" fill="none" stroke="#2a2a4a" stroke-width="18" stroke-linecap="round"/>
+            <!-- Colored segments -->
+            <path d="M 30 160 A 120 120 0 0 1 90 45" fill="none" stroke="#e74c3c" stroke-width="18" stroke-linecap="round" opacity="0.3"/>
+            <path d="M 90 45 A 120 120 0 0 1 130 28" fill="none" stroke="#f39c12" stroke-width="18" stroke-linecap="round" opacity="0.3"/>
+            <path d="M 130 28 A 120 120 0 0 1 170 28" fill="none" stroke="#2ecc71" stroke-width="18" stroke-linecap="round" opacity="0.3"/>
+            <path d="M 170 28 A 120 120 0 0 1 210 45" fill="none" stroke="#f39c12" stroke-width="18" stroke-linecap="round" opacity="0.3"/>
+            <path d="M 210 45 A 120 120 0 0 1 270 160" fill="none" stroke="#e74c3c" stroke-width="18" stroke-linecap="round" opacity="0.3"/>
+            <!-- Center tick marks -->
+            <line x1="150" y1="22" x2="150" y2="38" stroke="#2ecc71" stroke-width="2"/>
+            <!-- Needle -->
+            <line id="needle" x1="150" y1="155" x2="150" y2="35" stroke="#ffffff" stroke-width="3" stroke-linecap="round" transform="rotate(0, 150, 155)"/>
+            <!-- Center dot -->
+            <circle cx="150" cy="155" r="8" fill="#ffffff"/>
+            <!-- Labels -->
+            <text x="25" y="175" fill="#666" font-size="12" text-anchor="start">-50¢</text>
+            <text x="150" y="15" fill="#2ecc71" font-size="12" text-anchor="middle">0¢</text>
+            <text x="275" y="175" fill="#666" font-size="12" text-anchor="end">+50¢</text>
+          </svg>
+        </div>
+
+        <!-- Note display -->
+        <div id="note-display">
+          <span id="note-name">—</span>
+          <span id="octave"></span>
+        </div>
+        <div id="frequency-display">— Hz</div>
+        <div id="cents-display">
+          <span id="cents-value">0</span>
+          <span id="cents-label">cents</span>
+        </div>
+        <div id="tuning-status">Waiting for sound…</div>
+        <div id="beginner-tip"></div>
+      </div>
+
+      <!-- Target notes for instrument -->
+      <div id="target-notes">
+        <h3 id="target-title">Target Notes</h3>
+        <div id="notes-grid"></div>
+      </div>
+    </main>
+
+    <!-- Start button -->
+    <div id="start-section">
+      <button id="start-btn">🎤 Start Tuning</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <p id="footer-text">Use headphones for best results. Allow microphone access when prompted.</p>
+    </footer>
+  </div>
+
+  <script src="tuner.js"></script>
+</body>
+</html>

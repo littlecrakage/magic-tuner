@@ -1,0 +1,17 @@
+{
+  "id": "trumpet",
+  "icon": "🎺",
+  "labelKey": "trumpetLabel",
+  "buttonKey": "trumpet",
+  "notes": [
+    { "name": "Bb3", "freq": 233.08, "label": "Bb", "detailKey": "lowBb" },
+    { "name": "C4",  "freq": 261.63, "label": "C",  "detailKey": "lowC" },
+    { "name": "D4",  "freq": 293.66, "label": "D",  "detailKey": "" },
+    { "name": "Eb4", "freq": 311.13, "label": "Eb", "detailKey": "" },
+    { "name": "F4",  "freq": 349.23, "label": "F",  "detailKey": "" },
+    { "name": "G4",  "freq": 392.00, "label": "G",  "detailKey": "" },
+    { "name": "A4",  "freq": 440.00, "label": "A",  "detailKey": "tuningA" },
+    { "name": "Bb4", "freq": 466.16, "label": "Bb", "detailKey": "concertBb" },
+    { "name": "C5",  "freq": 523.25, "label": "C",  "detailKey": "highC" }
+  ]
+}

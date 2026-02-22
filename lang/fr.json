@@ -1,0 +1,113 @@
+{
+  "title": "🎵 Accordeur",
+  "trumpet": "🎺 Trompette",
+  "guitar": "🎸 Guitare",
+  "chromatic": "🎼 Chromatique",
+  "startTuning": "🎤 Commencer",
+  "stop": "⏹ Arrêter",
+  "waitingForSound": "En attente de son…",
+  "listening": "Écoute en cours…",
+  "micDenied": "⚠ Accès au micro refusé",
+  "inTune": "✓ Accordé !",
+  "slightlySharp": "↑ Légèrement aigu",
+  "slightlyFlat": "↓ Légèrement grave",
+  "tooSharp": "⬆ Trop aigu",
+  "tooFlat": "⬇ Trop grave",
+  "cents": "cents",
+  "targetNotes": "Notes cibles",
+  "chromaticAll": "Chromatique — Toutes les notes",
+  "chromaticDesc": "Détecte automatiquement toutes les notes",
+  "footer": "Utilisez un casque pour de meilleurs résultats. Autorisez l'accès au micro quand demandé.",
+  "tipGreat": "Bravo !",
+  "tipAlmost": "Presque !",
+  "tipAdjust": "Ajustement nécessaire",
+  "trumpetLabel": "🎺 Trompette (Sib)",
+  "guitarLabel": "🎸 Guitare (Standard)",
+  "chromaticLabel": "🎼 Chromatique",
+  "bugle": "📯 Clairon",
+  "bugleLabel": "📯 Clairon (Do)",
+  "violin": "🎻 Violon",
+  "violinLabel": "🎻 Violon (Standard)",
+
+  "lowBb": "Sib grave",
+  "lowC": "Do grave",
+  "tuningA": "La d'accord",
+  "concertBb": "Sib concert",
+  "highC": "Do aigu",
+  "str6": "6ème corde",
+  "str5": "5ème corde",
+  "str4": "4ème corde",
+  "str3": "3ème corde",
+  "str2": "2ème corde",
+  "str1": "1ère corde",
+
+  "bugleC4": "Do grave (1er harmonique)",
+  "bugleG4": "Sol (2e harmonique)",
+  "bugleC5": "Do médium (3e harmonique)",
+  "bugleE5": "Mi (4e harmonique)",
+  "bugleG5": "Sol (5e harmonique)",
+  "bugleC6": "Do aigu (6e harmonique)",
+
+  "violinG3": "4ème corde (la plus grave)",
+  "violinD4": "3ème corde",
+  "violinA4": "2ème corde",
+  "violinE5": "1ère corde (la plus aiguë)",
+
+  "tips": {
+    "trumpet": {
+      "sharp": {
+        "slight": "💡 Tirez la coulisse d'accord légèrement, ou détendez un peu votre embouchure.",
+        "big": "🔧 Votre note est trop haute ! Sortez davantage la coulisse d'accord. Essayez aussi de détendre vos lèvres et d'utiliser un air plus chaud."
+      },
+      "flat": {
+        "slight": "💡 Rentrez la coulisse d'accord un peu, ou resserrez légèrement votre embouchure.",
+        "big": "🔧 Votre note est trop basse ! Rentrez la coulisse d'accord. Essayez aussi de tendre vos lèvres et d'utiliser un air plus rapide et concentré."
+      },
+      "inTune": "🎉 Parfait ! Cette note est accordée. Gardez cette sensation et ce soutien d'air !"
+    },
+    "bugle": {
+      "sharp": {
+        "slight": "💡 Détendez légèrement votre embouchure pour baisser la note. Le clairon s'accorde uniquement avec les lèvres !",
+        "big": "🔧 Beaucoup trop aigu ! Détendez vos lèvres, ouvrez davantage votre cavité buccale et utilisez un air plus lent et plus chaud."
+      },
+      "flat": {
+        "slight": "💡 Resserrez légèrement votre embouchure pour monter la note. Concentrez le flux d'air.",
+        "big": "🔧 Beaucoup trop grave ! Tendez vos lèvres et utilisez un air plus rapide et concentré. Vérifiez votre posture."
+      },
+      "inTune": "🎉 Parfait ! Cette note est juste. Le clairon n'a pas de pistons, bravo pour le contrôle !"
+    },
+    "guitar": {
+      "sharp": {
+        "slight": "💡 Tournez très légèrement la mécanique pour détendre la corde (baisser la note).",
+        "big": "🔧 Beaucoup trop aigu ! Tournez la mécanique pour détendre (dérouler) la corde. Allez doucement — de petits tours font une grande différence."
+      },
+      "flat": {
+        "slight": "💡 Tournez très légèrement la mécanique pour tendre la corde (monter la note).",
+        "big": "🔧 Beaucoup trop grave ! Tournez la mécanique pour tendre (enrouler) la corde. Allez doucement et continuez à pincer la corde pour entendre le changement."
+      },
+      "inTune": "🎉 Parfait ! Cette corde est accordée. Passez à la suivante !"
+    },
+    "violin": {
+      "sharp": {
+        "slight": "💡 Tournez le tendeur fin légèrement dans le sens inverse des aiguilles d'une montre pour baisser la note.",
+        "big": "🔧 Beaucoup trop aigu ! Desserrez légèrement la cheville (tournez en s'éloignant de vous). Allez très doucement — les chevilles de violon sont sensibles."
+      },
+      "flat": {
+        "slight": "💡 Tournez le tendeur fin légèrement dans le sens des aiguilles d'une montre pour monter la note.",
+        "big": "🔧 Beaucoup trop grave ! Serrez la cheville doucement (tournez vers vous) en la poussant vers l'intérieur. Attention à ne pas casser la corde."
+      },
+      "inTune": "🎉 Parfait ! Cette corde est accordée. Passez à la suivante !"
+    },
+    "chromatic": {
+      "sharp": {
+        "slight": "💡 Vous êtes un peu trop aigu — essayez de baisser légèrement.",
+        "big": "🔧 Trop aigu ! Baissez votre note. L'aiguille doit être dans la zone verte au centre."
+      },
+      "flat": {
+        "slight": "💡 Vous êtes un peu trop grave — essayez de monter légèrement.",
+        "big": "🔧 Trop grave ! Montez votre note. L'aiguille doit être dans la zone verte au centre."
+      },
+      "inTune": "🎉 Parfait ! Vous êtes parfaitement accordé !"
+    }
+  }
+}

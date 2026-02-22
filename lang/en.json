@@ -1,0 +1,113 @@
+{
+  "title": "🎵 Tuner",
+  "trumpet": "🎺 Trumpet",
+  "guitar": "🎸 Guitar",
+  "chromatic": "🎼 Chromatic",
+  "startTuning": "🎤 Start Tuning",
+  "stop": "⏹ Stop",
+  "waitingForSound": "Waiting for sound…",
+  "listening": "Listening…",
+  "micDenied": "⚠ Microphone access denied",
+  "inTune": "✓ In Tune!",
+  "slightlySharp": "↑ Slightly Sharp",
+  "slightlyFlat": "↓ Slightly Flat",
+  "tooSharp": "⬆ Too Sharp",
+  "tooFlat": "⬇ Too Flat",
+  "cents": "cents",
+  "targetNotes": "Target Notes",
+  "chromaticAll": "Chromatic — All Notes",
+  "chromaticDesc": "Detects any note automatically",
+  "footer": "Use headphones for best results. Allow microphone access when prompted.",
+  "tipGreat": "Great job!",
+  "tipAlmost": "Almost there!",
+  "tipAdjust": "Needs adjustment",
+  "trumpetLabel": "🎺 Trumpet (Bb)",
+  "guitarLabel": "🎸 Guitar (Standard)",
+  "chromaticLabel": "🎼 Chromatic",
+  "bugle": "📯 Bugle",
+  "bugleLabel": "📯 Bugle (C)",
+  "violin": "🎻 Violin",
+  "violinLabel": "🎻 Violin (Standard)",
+
+  "lowBb": "Low Bb",
+  "lowC": "Low C",
+  "tuningA": "Tuning A",
+  "concertBb": "Concert Bb",
+  "highC": "High C",
+  "str6": "6th string",
+  "str5": "5th string",
+  "str4": "4th string",
+  "str3": "3rd string",
+  "str2": "2nd string",
+  "str1": "1st string",
+
+  "bugleC4": "Low C (1st harmonic)",
+  "bugleG4": "G (2nd harmonic)",
+  "bugleC5": "Middle C (3rd harmonic)",
+  "bugleE5": "E (4th harmonic)",
+  "bugleG5": "G (5th harmonic)",
+  "bugleC6": "High C (6th harmonic)",
+
+  "violinG3": "4th string (lowest)",
+  "violinD4": "3rd string",
+  "violinA4": "2nd string",
+  "violinE5": "1st string (highest)",
+
+  "tips": {
+    "trumpet": {
+      "sharp": {
+        "slight": "💡 Pull your tuning slide out a tiny bit, or relax your embouchure (lip tension) slightly.",
+        "big": "🔧 Your note is too high! Push the tuning slide out further. You can also try relaxing your lips and using a bit more warm air."
+      },
+      "flat": {
+        "slight": "💡 Push your tuning slide in a tiny bit, or firm up your embouchure slightly.",
+        "big": "🔧 Your note is too low! Push the tuning slide in. Also try firming up your lips and using faster, focused air."
+      },
+      "inTune": "🎉 Perfect! This note is in tune. Keep this feeling and air support!"
+    },
+    "bugle": {
+      "sharp": {
+        "slight": "💡 Relax your embouchure slightly to lower the pitch. The bugle is tuned by lips only!",
+        "big": "🔧 Way too high! Relax your lips, open your oral cavity more, and use slower, warmer air."
+      },
+      "flat": {
+        "slight": "💡 Firm up your embouchure slightly to raise the pitch. Focus the air stream.",
+        "big": "🔧 Way too low! Tighten your lips and use faster, more focused air. Make sure your posture is good."
+      },
+      "inTune": "🎉 Perfect! This note is right on. The bugle has no valves, so great lip control!"
+    },
+    "guitar": {
+      "sharp": {
+        "slight": "💡 Turn the tuning peg very slightly to loosen the string (lower the pitch).",
+        "big": "🔧 Way too high! Turn the tuning peg to loosen (unwind) the string. Go slowly — small turns make a big difference."
+      },
+      "flat": {
+        "slight": "💡 Turn the tuning peg very slightly to tighten the string (raise the pitch).",
+        "big": "🔧 Way too low! Turn the tuning peg to tighten (wind up) the string. Go slowly and keep plucking to hear the change."
+      },
+      "inTune": "🎉 Perfect! This string is in tune. Move on to the next one!"
+    },
+    "violin": {
+      "sharp": {
+        "slight": "💡 Turn the fine tuner slightly counter-clockwise to lower the pitch.",
+        "big": "🔧 Way too high! Loosen the peg slightly (turn away from you). Go very slowly — violin pegs are sensitive."
+      },
+      "flat": {
+        "slight": "💡 Turn the fine tuner slightly clockwise to raise the pitch.",
+        "big": "🔧 Way too low! Tighten the peg gently (turn towards you) while pushing it in. Be careful not to break the string."
+      },
+      "inTune": "🎉 Perfect! This string is in tune. Move on to the next one!"
+    },
+    "chromatic": {
+      "sharp": {
+        "slight": "💡 You're a little sharp — try to lower your pitch slightly.",
+        "big": "🔧 Too sharp! Lower your pitch. The needle should be in the green center zone."
+      },
+      "flat": {
+        "slight": "💡 You're a little flat — try to raise your pitch slightly.",
+        "big": "🔧 Too flat! Raise your pitch. The needle should be in the green center zone."
+      },
+      "inTune": "🎉 Perfect! You're right in tune!"
+    }
+  }
+}
