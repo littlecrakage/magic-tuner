@@ -105,7 +105,7 @@ function autoCorrelate(buffer, sampleRate) {
 
   // Trim silence from edges
   let r1 = 0, r2 = buffer.length - 1;
-  const threshold = 0.2;
+  const threshold = 0.05;
   for (let i = 0; i < buffer.length / 2; i++) {
     if (Math.abs(buffer[i]) < threshold) { r1 = i; } else break;
   }
@@ -305,8 +305,25 @@ function playReferenceTone(freq) {
 
 // ===== Audio Pipeline =====
 async function startListening() {
+  // Secure context (HTTPS) is required for microphone access
+  if (window.isSecureContext === false) {
+    tuningStatus.textContent = '⚠ HTTPS required for microphone access';
+    tuningStatus.className = 'sharp';
+    return;
+  }
+
+  if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+    tuningStatus.textContent = '⚠ Microphone API not available in this browser';
+    tuningStatus.className = 'sharp';
+    return;
+  }
+
   try {
     audioContext = new (window.AudioContext || window.webkitAudioContext)();
+    // Mobile browsers may create AudioContext in suspended state
+    if (audioContext.state === 'suspended') {
+      await audioContext.resume();
+    }
     mediaStream = await navigator.mediaDevices.getUserMedia({
       audio: {
         echoCancellation: false,
