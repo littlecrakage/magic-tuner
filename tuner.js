@@ -76,6 +76,8 @@ let mediaStream = null;
 let isListening = false;
 let animFrameId = null;
 let smoothedCents = 0;
+let lastPitchTime = 0;
+const NO_SIGNAL_TIMEOUT = 1500; // ms before resetting display when no pitch detected
 
 // ===== DOM Elements =====
 const startBtn = document.getElementById('start-btn');
@@ -369,17 +371,28 @@ function stopListening() {
 function detectPitch() {
   if (!isListening) return;
 
+  // Recover from suspended AudioContext (e.g. after screen lock / tab switch)
+  if (audioContext && audioContext.state === 'suspended') {
+    audioContext.resume();
+  }
+
   const buffer = new Float32Array(analyserNode.fftSize);
   analyserNode.getFloatTimeDomainData(buffer);
 
+  const now = performance.now();
   const freq = autoCorrelate(buffer, audioContext.sampleRate);
 
   if (freq > 0 && freq > 50 && freq < 2000) {
+    lastPitchTime = now;
     const noteInfo = frequencyToNote(freq);
     updateDisplay(freq, noteInfo);
     updateGauge(noteInfo.cents);
+  } else if (lastPitchTime && (now - lastPitchTime > NO_SIGNAL_TIMEOUT)) {
+    // No valid pitch for a while — reset so the needle doesn't stay stuck
+    resetDisplay();
+    tuningStatus.textContent = t('listening');
+    lastPitchTime = 0;
   }
-  // If no good signal, keep last display (don't flicker)
 
   animFrameId = requestAnimationFrame(detectPitch);
 }
@@ -488,3 +501,10 @@ boot();
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('sw.js').catch(() => {});
 }
+
+// Resume AudioContext when tab/app becomes visible again (mobile browsers suspend it)
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && isListening && audioContext) {
+    audioContext.resume();
+  }
+});
